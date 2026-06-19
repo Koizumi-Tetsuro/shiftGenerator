@@ -213,7 +213,7 @@ window.addEventListener("keyup", event => {
         }else if(goNext){
             focusNow = Number(focusNow.replace("Start", "")) + 1 + "Start";
         }
-    } else if (focusNow.includes("End") && (document.getElementById(focusNow).value > 240 || document.getElementById(focusNow).value.length == 4)) {
+    } else if (focusNow.includes("End") && (document.getElementById(focusNow).value > 240 || document.getElementById(focusNow).value.length == 4 || goNext)) {
         focusNow = Number(focusNow.replace("End", "")) + 1 + "Start";
     }
     
